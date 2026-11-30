@@ -1,8 +1,8 @@
 class Rite < Formula
   desc "DSL and runtime for cryptographic key ceremonies"
   homepage "https://ritely.io"
-  url "https://github.com/rite-ly/rite/releases/download/v0.9.0/rite-0.9.0-darwin-arm64.tar.gz"
-  sha256 "9647d65314d88fd3e06b88e68a046484267d8c093dee9527b7e6e27ca01625d8"
+  url "https://github.com/rite-ly/rite/releases/download/v0.10.0/rite-0.10.0-darwin-arm64.tar.gz"
+  sha256 "83347d7e6b8129bd551a0d288a4e65907d0cb2e5a5dee17c4fa06e02444fa1c1"
   license "GPL-3.0-only"
 
   on_macos do
@@ -11,12 +11,12 @@ class Rite < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/rite-ly/rite/releases/download/v0.9.0/rite-0.9.0-linux-amd64.tar.gz"
-      sha256 "c7ed4e9d7a47043643a306ea506c9e9d0a51b76fc0d0334210366efdd8e6339d"
+      url "https://github.com/rite-ly/rite/releases/download/v0.10.0/rite-0.10.0-linux-amd64.tar.gz"
+      sha256 "a5c663f973e94101ec9650fbbeb00fa8c4991facd6093e432693cce75af9c6b9"
     end
     on_arm do
-      url "https://github.com/rite-ly/rite/releases/download/v0.9.0/rite-0.9.0-linux-arm64.tar.gz"
-      sha256 "f0f02bd48b3bf9d6391632a793f681353a8b4a939f9e135be600d4f284e64a98"
+      url "https://github.com/rite-ly/rite/releases/download/v0.10.0/rite-0.10.0-linux-arm64.tar.gz"
+      sha256 "769d3446bc26b6f3b58e208f99f468e031821dc065247950f74b1e66bf546b66"
     end
   end
 
