@@ -22,7 +22,8 @@ SUMS="${TMP_DIR}/SHA256SUMS"
 curl -fsSL -o "${SUMS}" \
   "https://github.com/${REPO}/releases/download/v${VERSION}/SHA256SUMS"
 
-sha_for() {
+sha_for()
+{
   local asset="rite-${VERSION}-${1}.tar.gz"
   local line
   if ! line=$(grep -E "[ /]${asset}\$" "${SUMS}")
