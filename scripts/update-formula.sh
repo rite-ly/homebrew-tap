@@ -4,6 +4,10 @@
 # Usage:
 #   ./scripts/update-formula.sh VERSION
 
+# A failing sha_for fails the assignment, which set -e catches. The
+# suggested inherit_errexit needs bash 4.4; macOS ships bash 3.2.
+# shellcheck disable=SC2311
+
 set -euo pipefail
 
 REPO="rite-ly/rite"
